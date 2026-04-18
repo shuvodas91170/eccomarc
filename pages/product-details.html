@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LUXE STORE — Product Details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="../index.html">LUXE<span>STORE</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link active" href="product-details.html">Details</a></li>
+        <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3">
+        <span id="datetime-badge"></span>
+        <a href="products.html" class="position-relative" style="color:var(--white);">
+          <i class="bi bi-bag fs-5"></i>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== BREADCRUMB ===== -->
+<div class="container">
+  <div class="breadcrumb-nav">
+    <a href="../index.html">Home</a>
+    <span class="sep">/</span>
+    <a href="products.html">Products</a>
+    <span class="sep">/</span>
+    <span style="color:var(--accent);">Classic Leather Bag</span>
+  </div>
+</div>
+
+<!-- ===== PRODUCT DETAIL ===== -->
+<section class="section-pad-sm">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+
+      <!-- LEFT: Image Zoom -->
+      <div class="col-lg-6">
+        <div style="position:relative;">
+          <!-- Main zoom container -->
+          <div class="zoom-container" style="border:2px solid rgba(17,17,17,.08);">
+            <div class="zoom-lens"></div>
+            <img id="main-product-img"
+                 src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700&q=90"
+                 alt="Classic Leather Bag"/>
+            <!-- Zoom result panel -->
+            <div class="zoom-result">
+              <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700&q=90" alt="Zoomed"/>
+            </div>
+          </div>
+
+          <!-- Zoom instruction -->
+          <p style="font-size:.7rem;color:rgba(17,17,17,.4);letter-spacing:1px;margin-top:.5rem;">
+            <i class="bi bi-search" style="color:var(--accent);"></i>&nbsp; HOVER TO ZOOM
+          </p>
+
+          <!-- Thumbnails -->
+          <div class="zoom-thumbs">
+            <img class="zoom-thumb active"
+                 src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80" alt="View 1"/>
+            <img class="zoom-thumb"
+                 src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80" alt="View 2"/>
+            <img class="zoom-thumb"
+                 src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=400&q=80" alt="View 3"/>
+            <img class="zoom-thumb"
+                 src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&q=80" alt="View 4"/>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Details -->
+      <div class="col-lg-6">
+        <span class="section-label">Accessories · Bags</span>
+        <h1 class="product-detail-title">Classic Leather Tote Bag</h1>
+        <div class="d-flex align-items-center gap-2 mt-2 mb-3">
+          <span class="stars fs-5">★★★★★</span>
+          <span style="font-size:.8rem;color:rgba(17,17,17,.45);">(128 reviews)</span>
+        </div>
+
+        <div class="detail-price">$89.00 <span class="old">$120.00</span></div>
+        <p style="font-size:.8rem;color:#27ae60;font-weight:700;margin-top:.4rem;">
+          <i class="bi bi-check-circle-fill"></i> In Stock — Ships in 2-3 days
+        </p>
+
+        <hr style="border-color:rgba(17,17,17,.1);margin:1.5rem 0;"/>
+
+        <!-- Color -->
+        <div class="mb-3">
+          <div class="form-label">Color — <span style="color:var(--accent);">Tan Brown</span></div>
+          <div class="d-flex gap-2">
+            <div style="width:28px;height:28px;background:#8B5E3C;border:3px solid var(--accent);cursor:pointer;"></div>
+            <div style="width:28px;height:28px;background:#111111;border:2px solid rgba(17,17,17,.2);cursor:pointer;" onclick="this.style.borderColor='var(--accent)'"></div>
+            <div style="width:28px;height:28px;background:#C8A96E;border:2px solid rgba(17,17,17,.2);cursor:pointer;" onclick="this.style.borderColor='var(--accent)'"></div>
+          </div>
+        </div>
+
+        <!-- Size -->
+        <div class="mb-3">
+          <div class="form-label">Size</div>
+          <div class="d-flex gap-2 flex-wrap">
+            <button class="size-btn">S</button>
+            <button class="size-btn active">M</button>
+            <button class="size-btn">L</button>
+            <button class="size-btn">XL</button>
+          </div>
+        </div>
+
+        <!-- Quantity -->
+        <div class="mb-4">
+          <div class="form-label">Quantity</div>
+          <div class="d-flex align-items-center gap-0">
+            <button class="qty-btn" id="qty-minus">−</button>
+            <input class="qty-input" id="qty-input" type="number" value="1" min="1"/>
+            <button class="qty-btn" id="qty-plus">+</button>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="d-flex gap-3 flex-wrap mb-4">
+          <button class="btn-primary-custom flex-grow-1 add-to-cart-btn" style="padding:14px 24px;">
+            <i class="bi bi-bag-plus"></i>&nbsp; Add to Cart
+          </button>
+          <button class="btn-outline-custom px-4" title="Wishlist">
+            <i class="bi bi-heart"></i>
+          </button>
+        </div>
+
+        <!-- Meta -->
+        <div class="product-meta d-flex flex-column gap-1">
+          <div>SKU: <span>LXS-BAG-001</span></div>
+          <div>Category: <span>Accessories, Bags</span></div>
+          <div>Tags: <span>Leather, Tote, Minimal</span></div>
+        </div>
+
+        <!-- Share -->
+        <div class="d-flex gap-3 mt-3">
+          <span style="font-size:.72rem;letter-spacing:2px;text-transform:uppercase;font-weight:700;color:rgba(17,17,17,.45);">Share:</span>
+          <a href="#" style="color:var(--accent);font-size:1rem;"><i class="bi bi-instagram"></i></a>
+          <a href="#" style="color:var(--accent);font-size:1rem;"><i class="bi bi-facebook"></i></a>
+          <a href="#" style="color:var(--accent);font-size:1rem;"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== DETAIL TABS ===== -->
+<section class="section-pad-sm" style="border-top:2px solid rgba(17,17,17,.07);">
+  <div class="container">
+    <div class="detail-tabs d-flex gap-0 border-bottom border-2" style="border-color:rgba(17,17,17,.1) !important;">
+      <button class="tab-btn active" data-tab="tab-description">Description</button>
+      <button class="tab-btn" data-tab="tab-details">Details</button>
+      <button class="tab-btn" data-tab="tab-reviews">Reviews (128)</button>
+    </div>
+
+    <!-- Description -->
+    <div class="tab-content-panel active" id="tab-description">
+      <div class="row">
+        <div class="col-lg-8">
+          <p style="font-size:.92rem;line-height:1.8;color:rgba(17,17,17,.75);">
+            The Classic Leather Tote is a timeless piece crafted from full-grain vegetable-tanned leather. Designed for the modern professional, it combines elegance with function. The structured silhouette holds its shape over time while developing a rich patina with use.
+          </p>
+          <p style="font-size:.92rem;line-height:1.8;color:rgba(17,17,17,.75);margin-top:1rem;">
+            Interior features a zippered pocket, two slip pockets, and a key clip. The adjustable shoulder strap and top handles offer versatile carrying options for any occasion.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Details -->
+    <div class="tab-content-panel" id="tab-details">
+      <div class="row">
+        <div class="col-md-6">
+          <table class="table" style="font-size:.88rem;">
+            <tbody>
+              <tr><td style="color:rgba(17,17,17,.5);width:140px;">Material</td><td style="font-weight:600;">Full-grain leather</td></tr>
+              <tr><td style="color:rgba(17,17,17,.5);">Dimensions</td><td style="font-weight:600;">38 × 28 × 12 cm</td></tr>
+              <tr><td style="color:rgba(17,17,17,.5);">Weight</td><td style="font-weight:600;">0.9 kg</td></tr>
+              <tr><td style="color:rgba(17,17,17,.5);">Hardware</td><td style="font-weight:600;">Antique brass</td></tr>
+              <tr><td style="color:rgba(17,17,17,.5);">Closure</td><td style="font-weight:600;">Magnetic snap + zip</td></tr>
+              <tr><td style="color:rgba(17,17,17,.5);">Origin</td><td style="font-weight:600;">Handmade in Italy</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reviews -->
+    <div class="tab-content-panel" id="tab-reviews">
+      <div class="row g-4">
+        <!-- Review 1 -->
+        <div class="col-md-6">
+          <div style="border:2px solid rgba(17,17,17,.08);padding:1.5rem;">
+            <div class="d-flex justify-content-between mb-2">
+              <strong style="font-size:.9rem;">Sarah M.</strong>
+              <span class="stars">★★★★★</span>
+            </div>
+            <p style="font-size:.83rem;color:rgba(17,17,17,.6);">Absolutely love this bag. The leather quality is superb and the size is perfect for everyday use. Gets compliments everywhere.</p>
+            <small style="color:rgba(17,17,17,.35);">March 12, 2025</small>
+          </div>
+        </div>
+        <!-- Review 2 -->
+        <div class="col-md-6">
+          <div style="border:2px solid rgba(17,17,17,.08);padding:1.5rem;">
+            <div class="d-flex justify-content-between mb-2">
+              <strong style="font-size:.9rem;">James K.</strong>
+              <span class="stars">★★★★☆</span>
+            </div>
+            <p style="font-size:.83rem;color:rgba(17,17,17,.6);">Great quality for the price. Took a star off only because delivery took slightly longer than expected, but the product itself is flawless.</p>
+            <small style="color:rgba(17,17,17,.35);">February 28, 2025</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== RELATED PRODUCTS ===== -->
+<section class="section-pad" style="background:#F0EDE7;">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">More Like This</span>
+      <h2 class="section-title">Related Products</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="row g-4">
+      <div class="col-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80" alt="Product"/>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Accessories · Wallets</div>
+            <div class="product-name">Slim Card Wallet</div>
+            <div class="stars">★★★★★</div>
+            <div class="product-price">$34.00</div>
+            <button class="btn-primary-custom mt-2 w-100 add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Product"/>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Accessories · Watches</div>
+            <div class="product-name">Minimal Timepiece</div>
+            <div class="stars">★★★★★</div>
+            <div class="product-price">$219.00</div>
+            <button class="btn-primary-custom mt-2 w-100 add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3 d-none d-md-block">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=400&q=80" alt="Product"/>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Accessories · Bags</div>
+            <div class="product-name">Crossbody Clutch</div>
+            <div class="stars">★★★★☆</div>
+            <div class="product-price">$62.00</div>
+            <button class="btn-primary-custom mt-2 w-100 add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3 d-none d-lg-block">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&q=80" alt="Product"/>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Accessories · Bags</div>
+            <div class="product-name">Evening Clutch</div>
+            <div class="stars">★★★★★</div>
+            <div class="product-price">$58.00</div>
+            <button class="btn-primary-custom mt-2 w-100 add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-brand">LUXE<span>STORE</span></div>
+        <p class="footer-desc">Premium lifestyle products curated for discerning taste.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Shop</div>
+        <ul class="footer-links">
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="products.html">New Arrivals</a></li>
+          <li><a href="products.html">Sale</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Account</div>
+        <ul class="footer-links">
+          <li><a href="signup.html">Register</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <div class="footer-heading">Newsletter</div>
+        <form class="newsletter-form d-flex gap-2" onsubmit="event.preventDefault(); showToast('Subscribed!');">
+          <input type="email" class="form-control" placeholder="Your email" required/>
+          <button type="submit" class="btn-primary-custom">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex justify-content-between flex-wrap gap-2">
+      <span>&copy; 2025 LuxeStore. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
